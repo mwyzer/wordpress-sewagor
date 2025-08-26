@@ -1,0 +1,86 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Dark",
+  "version": 2,
+  "settings": {
+    "color": {
+        "palette": [
+            {
+              "slug": "background",
+              "color": "#000000",
+              "name": "Background"
+            },
+            {
+              "slug": "primary",
+              "color": "#E367E3",
+              "name": "Primary"
+            },
+            {
+              "slug": "secondary",
+              "color": "#332467",
+              "name": "secondary"
+            },
+            {
+              "slug": "border-color",
+              "color": "#5b5858",
+              "name": "Border Color"
+            },
+            {
+              "slug": "secondary-light",
+              "color": "#33246714",
+              "name": "secondary Light"
+            },
+            {
+              "slug": "primary-dark",
+              "color": "#C946C9",
+              "name": "Primary Dark"
+            },
+            {
+              "slug": "primary-light",
+              "color": "#f8c1f8",
+              "name": "Primary Light"
+            },
+            {
+              "slug": "tertiary",
+              "color": "#7f56d9",
+              "name": "Tertiary"
+            },
+            {
+              "slug": "header-bg",
+              "color": "#180E3C",
+              "name": "Header Bg"
+            },
+            {
+              "slug": "heading",
+              "color": "#ffffff",
+              "name": "Heading"
+            },
+            {
+              "slug": "body-text",
+              "color": "#babac4",
+              "name": "Body Text"
+            },
+            {
+              "slug": "watermark-color",
+              "color": "#716F75",
+              "name": "Watermark Color"
+            },
+            {
+              "slug": "tertiary-text-color",
+              "color": "#f6f7fa",
+              "name": "Tertiary Text Color"
+            },
+            {
+              "slug": "tertiary-bg-color",
+              "color": "#141414",
+              "name": "Tertiary Bg Color"
+            },
+            {
+              "slug": "foreground",
+              "color": "#ffffff",
+              "name": "Foreground"
+            }
+        ]
+    }
+  }
+}

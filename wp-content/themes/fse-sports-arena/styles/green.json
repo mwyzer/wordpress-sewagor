@@ -1,0 +1,98 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Green",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "background",
+          "color": "#ffffff",
+          "name": "Background"
+        },
+        {
+          "slug": "primary",
+          "color": "#0BB640",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#400813",
+          "name": "secondary"
+        },
+        {
+          "slug": "border-color",
+          "color": "#dadada",
+          "name": "Border Color"
+        },
+        {
+          "slug": "secondary-light",
+          "color": "#8F0B266E",
+          "name": "secondary Light"
+        },
+        {
+          "slug": "primary-dark",
+          "color": "#107530",
+          "name": "Primary Dark"
+        },
+        {
+          "slug": "primary-light",
+          "color": "#AFF3C5",
+          "name": "Primary Light"
+        },
+        {
+          "slug": "tertiary",
+          "color": "#0B82B6",
+          "name": "Tertiary"
+        },
+        {
+          "slug": "header-bg",
+          "color": "#660317",
+          "name": "Header Bg"
+        },
+        {
+          "slug": "heading",
+          "color": "#400813",
+          "name": "Heading"
+        },
+        {
+          "slug": "body-text",
+          "color": "#7A758E",
+          "name": "Body Text"
+        },
+        {
+          "slug": "watermark-color",
+          "color": "#FFEEF1",
+          "name": "Watermark Color"
+        },
+        {
+          "slug": "tertiary-text-color",
+          "color": "#999999",
+          "name": "Tertiary Text Color"
+        },
+        {
+          "slug": "tertiary-bg-color",
+          "color": "#f6f7fa",
+          "name": "Tertiary Bg Color"
+        },
+        {
+          "slug": "foreground",
+          "color": "#000000",
+          "name": "Foreground"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--figtree)"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--figtree)"
+    }
+  }
+}
